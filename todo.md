@@ -188,3 +188,8 @@
 - [ ] Add `dragonimage.web.app` to Firebase Authorized Domains and verify mobile Google sign-in
 - [ ] Verify image-generation API returns JSON from the clean domain after backend publish
 - [x] Document the Firebase project ID visibility and safe client-config explanation
+
+## GoDaddy Custom Domain Transition
+- [x] Permanently delete the created `dragonimage` Firebase Hosting site
+- [x] Verify only the unavoidable default Firebase site remains
+- [ ] Connect the user's GoDaddy domain after they provide the exact domain name

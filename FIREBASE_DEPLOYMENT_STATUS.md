@@ -51,8 +51,14 @@ Keep `prince-f7668.web.app` only if you still want the old URL to remain usable.
 
 - Deleted secondary site `prince-f7668-6831e.web.app`.
 - Firebase does not allow deleting the project's default Hosting site `prince-f7668.web.app`; this is a Firebase platform restriction. It is no longer used for deployment.
-- `dragonimage.web.app` is the active clean Hosting site.
+- `dragonimage.web.app` was the clean Hosting site and has now been permanently deleted at the user's request.
 - The Firebase browser config contains `apiKey`, `projectId`, `appId`, and messaging IDs. These are public client identifiers, not private secrets. Private Admin keys and image-generation API keys must stay server-side.
 - The login hook now uses mobile redirect sign-in instead of popup sign-in and shows clearer messages for `auth/user-cancelled`, popup closure, unauthorized domain, and disabled providers.
-- Add `dragonimage.web.app` in Firebase Console → Authentication → Settings → Authorized domains. Without this, Firebase Auth can reject the clean domain.
+- Add the user's future GoDaddy domain in Firebase Console → Authentication → Settings → Authorized domains after the custom domain is connected.
 - The image-generation API still depends on publishing the updated Manus backend CORS change; Firebase Hosting alone cannot run the Express/tRPC server.
+
+## GoDaddy transition update
+
+The Firebase Hosting site `dragonimage.web.app` was permanently deleted as requested. The only remaining Hosting site is the unavoidable Firebase default site `prince-f7668.web.app`; Firebase does not permit deleting that default site. Local `.firebaserc` and `firebase.json` no longer reference the deleted dragonimage target and are ready for a future custom GoDaddy domain setup.
+
+The exact GoDaddy domain name is still required before DNS records and Firebase custom-domain verification can be configured.

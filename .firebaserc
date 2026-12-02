@@ -2,14 +2,6 @@
   "projects": {
     "default": "prince-f7668"
   },
-  "targets": {
-    "prince-f7668": {
-      "hosting": {
-        "clean": [
-          "dragonimage"
-        ]
-      }
-    }
-  },
+  "targets": {},
   "etags": {}
 }
